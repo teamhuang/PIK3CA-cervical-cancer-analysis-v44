@@ -39,7 +39,7 @@
   "pfi_v39.py": "788f8c069d58615b89291aef51b942ed306e0460b0938238993e0f15ce1044a1",
   "postprocess_v39.py": "029ee31b060d94e7dd3539b0ced4596ff3cdd49a96c9ba888157e6c20ffca787",
   "rank_overlap_v37.py": "b96ca28f5aa3b1148dfe6ce3f3a889a4145ddab3eb605cc1fb4be39de10c6059",
-  "README.md": "df4a5f8b72601e17148c01568f854b9b2299ef7061e09f69f1ad8c3083c2ee3e",
+  "README.md": "ea3eb03164a7ba30b22195c685f4b67b7bab3602faaca44216e4d8cc2da98c37",
   "requirements.txt": "4ef63e235e0d905308bda51d4904da1489471b5f3231551d45f6c5c01cebae90",
   "revision_v25/code/common.py": "8bbd49401d620f202f475e9c1ecbbe867e1dc089716de9dcd474fafedb644ae4",
   "revision_v25/code/rr_a145_unified_crosscohort.py": "ab956dd0375cd9c178d44c7d67ba65e6c2f658f3465eabdb7d1872a37c70d34c",
@@ -58,5 +58,7 @@
   "audit_v47/rank_permutation.json": "f02ebdb48526b9dabbc01c0464a8b2c46c3ada16ea663240f7b13ce9a6350a31",
   "audit_v48/external_rho.tsv": "7f3791ee1cc7f4c7aee93ad4417e89023874151860c2f5c6b77838518e9c1cf9",
   "audit_v48/tcga_3q_arm.tsv": "876f77c0d6db69f9c52de88201e0b2ffb0a2a4da475fae35cc3c4096882b694f",
-  "docs/v48_addendum.md": "cec51a45255ddb2b6c0ef9bf8b480e35b70ff7318134c74361b47fe40d173693"
+  "docs/v48_addendum.md": "cec51a45255ddb2b6c0ef9bf8b480e35b70ff7318134c74361b47fe40d173693",
+  "plot_figures_v49.py": "48af1d957b29b4a02934a2a485478d1cdf6839f30c7272d0ef01800fc91806db",
+  "figure_aggregates_v49.json": "7042a3b987c4f210dc17bbf7559a020513b7b6c352d1b50315eae328851a84d7"
 }

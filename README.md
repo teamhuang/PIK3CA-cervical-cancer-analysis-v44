@@ -56,3 +56,10 @@ source matrices, historical intermediates, GDC masked segments and case manifest
 These inputs are not distributed here. Obtain them under their respective terms.
 The 3q measure is a length-weighted segment-mean proxy, not a GISTIC call.
 Only aggregate outputs are included. The code is shared on GitHub.
+
+## v49 figure presentation
+
+The analysis estimates are unchanged from v48. Run
+`python plot_figures_v49.py` to render Figure 3 and Figure S8 from
+the bundled aggregate estimates. Figure S8 emphasises the stage- and
+genotype-adjusted model while retaining the initial model.
