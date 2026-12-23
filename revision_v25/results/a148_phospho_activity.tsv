@@ -1,0 +1,4 @@
+set	analysis	n	beta	p	n_sites	abundance_adjusted	note
+AKT	activity_score_HS_vs_WT	117	0.21831761828794574	0.06305162812304414	89	True	n_HS=29 n_WT=88
+mTOR	activity_score_HS_vs_WT	117	-0.04251202345213752	0.4718502183019426	98	True	n_HS=29 n_WT=88
+S6K	activity_score_HS_vs_WT	117	-0.03351363989979311	0.5653404377884659	72	True	n_HS=29 n_WT=88
