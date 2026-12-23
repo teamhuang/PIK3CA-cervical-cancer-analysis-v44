@@ -18,5 +18,7 @@ for x,y,w,h,title,body in boxes:
  ax.text(x+.018,y+h-.070,body,va='top',linespacing=1.45,fontsize=8.6)
 ax.text(.5,.075,'Cohort frames differ by assay and available covariates.',ha='center',fontsize=8,color='#334750')
 fig.subplots_adjust(left=.025,right=.975,top=.98,bottom=.04)
+from pathlib import Path
+Path('revision_v44/figures').mkdir(parents=True,exist_ok=True)
 fig.savefig('revision_v44/figures/Figure1.png',dpi=300,facecolor='white')
 plt.close(fig)

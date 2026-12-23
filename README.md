@@ -6,7 +6,7 @@ This repository contains analysis and verification scripts, recorded environment
 
 ## Scope and limitations
 
-The PC1, rank-overlap and protein analyses were specified retrospectively after inspection of the PUMC entry contrast. The analysis history is documented in [the analysis notes](docs/analysis_notes_v44.md). The source snapshot has not been rerun end to end in a clean environment. The input manifest covers key inputs, and is not a complete dependency lock. Historical intermediates and authorised source data must be prepared separately. Do not treat the CI checks as independent scientific verification.
+The PC1, rank-overlap and protein analyses were specified retrospectively after inspection of the PUMC entry contrast. The analysis history is documented in [the analysis notes](docs/analysis_notes_v44.md). The source snapshot has not been rerun end to end in a clean environment. The input manifest covers key inputs, and is not a complete dependency lock. Historical intermediates and authorised source data must be prepared separately. The local snapshot check does not establish independent scientific verification.
 
 ## Environment
 
