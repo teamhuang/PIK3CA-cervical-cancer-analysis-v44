@@ -40,8 +40,19 @@ See `input_manifest.json` and individual script headers for required inputs. Sou
 
 ## Provenance
 
-The snapshot corresponds to the manuscript's Additional file 3. Aggregate outputs included for the historical phosphoprotein analyses are labelled by assay. The original source archive SHA-256 is recorded in `docs/source_archive_sha256.txt`. File integrity hashes are in `script_sha256.json`. No Zenodo DOI is assigned by creating this repository. A version DOI can be added after an authorised archive deposit.
+The snapshot corresponds to the manuscript's Additional file 3. Aggregate outputs included for the historical phosphoprotein analyses are labelled by assay. The original source archive SHA-256 is recorded in `docs/source_archive_sha256.txt`. File integrity hashes are in `script_sha256.json`. 
 
 ## Licence
 
 No licence has been selected for this snapshot. Confirm rights and choose an appropriate licence before granting reuse permissions.
+
+## v48 supplementary analyses
+
+The v48 update adds the harmonised PUMC correlation permutation, TCW sensitivity
+summary, two-sided CN-CC/Ojesina rank tests and a TCGA 3q segment proxy sensitivity.
+Run `rank_permutation_v47.py` and `analyses_v48.py` from a prepared project root.
+The latter calls the data assembly in `analysis_v39.py` and requires the local
+source matrices, historical intermediates, GDC masked segments and case manifest.
+These inputs are not distributed here. Obtain them under their respective terms.
+The 3q measure is a length-weighted segment-mean proxy, not a GISTIC call.
+Only aggregate outputs are included. The code is shared on GitHub.

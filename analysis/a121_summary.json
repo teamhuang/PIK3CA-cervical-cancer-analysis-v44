@@ -1,0 +1,325 @@
+{
+ "analysis": "a121",
+ "seed": 42,
+ "context_semantics": {
+  "n_ctg_snvs_checked": 27264,
+  "refC_centre_is_C": 27264,
+  "refC_centre_not_C": 0,
+  "refG_centre_is_G": 0,
+  "refG_centre_not_G": 0,
+  "conclusion": "11-mer CONTEXT centre (position 6 of the 11-mer, i.e. trimer ctx[4:7] position 2) equals the REFERENCE allele; data are not pre-folded to a pyrimidine orientation; ref C and ref G rows both present",
+  "n_maf_files": 289,
+  "n_cases": 287
+ },
+ "totals": {
+  "can_ct_at_tcw": 6626,
+  "can_cg_at_tcw": 5130,
+  "atg_tcw_ct": 9401,
+  "atg_tcw_cg": 5482,
+  "n_ct": 20354,
+  "n_cg": 6910,
+  "rev_ga": 6541,
+  "rev_gt": 1262,
+  "median_rev_ga": 9.0
+ },
+ "index_definitions": {
+  "a119_as_implemented": "apobec_diff = #(C>T|C>G pooled alts at TC[A/T/G]) − #(C>T|C>G pooled alts at non-TC[A/T/G]) — a TCW-vs-non-TCW imbalance statistic over the full C>T|C>G pool (NOTE: the a119 'W' mask includes G, i.e. TCG is inside)",
+  "canonical_roberts_fwd": "apo_fwd_can = #(C>T at TC[A/T]) − #(C>G at TC[A/T]), forward strand only — C>T minus C>G among canonical TCW contexts (Roberts 2013 tCw−tCg form; W = A/T)",
+  "strand_folded": "apo_folded_can = apo_fwd_can + #(G>A at [A/T]GA) − #(G>T at [A/T]GA) — both strands folded to pyrimidine orientation",
+  "fraction_form": "apo_frac_form = #(C>G at TC[A/T]) / #(all C>G) − #(C>T at TC[A/T]) / #(all C>T) — the Roberts-style fraction-difference enrichment (burden-independent by construction)"
+ },
+ "def_agreement": {
+  "canonical_vs_a119": {
+   "pearson": -0.6262128268765721,
+   "spearman": 0.20509226186538623
+  }
+ },
+ "apobec_tmb_correlation": {
+  "a119_diff": {
+   "pearson": -0.7920091767058229,
+   "spearman": 0.5856249204197357
+  },
+  "canonical_fwd": {
+   "pearson": 0.5611118023858223,
+   "spearman": 0.29235093142138874
+  },
+  "canonical_folded": {
+   "pearson": 0.3154998696546469,
+   "spearman": 0.7297775092447434
+  },
+  "apobec_frac_vs_tmb": {
+   "pearson": -0.0061289374485581916,
+   "spearman": 0.5932130791849703
+  },
+  "note": "count-difference indexes correlate with TMB (expected: both grow with mutational opportunity); the fraction-difference form is expected to be less burden-dependent"
+ },
+ "regression_n284": {
+  "n": 284,
+  "n_hs": 56,
+  "base_beta": 0.7834658028763785,
+  "models": [
+   {
+    "model": "BASE",
+    "n": 284,
+    "beta": 0.7835,
+    "se": 0.1239,
+    "ci_lo": 0.5396,
+    "ci_hi": 1.0273,
+    "p": 1.039e-09,
+    "delta_vs_base": 0.0
+   },
+   {
+    "model": "a119_diff",
+    "n": 284,
+    "beta": 0.7928,
+    "se": 0.1247,
+    "ci_lo": 0.5472,
+    "ci_hi": 1.0384,
+    "p": 8.726e-10,
+    "delta_vs_base": 0.0093
+   },
+   {
+    "model": "a119_diff",
+    "n": 284,
+    "term": "apobec_diff_a119_z",
+    "beta": -0.0402,
+    "se": 0.058,
+    "ci_lo": -0.1544,
+    "ci_hi": 0.074,
+    "p": 0.4893,
+    "delta_vs_base": NaN
+   },
+   {
+    "model": "canonical_fwd",
+    "n": 284,
+    "beta": 0.7718,
+    "se": 0.125,
+    "ci_lo": 0.5256,
+    "ci_hi": 1.018,
+    "p": 2.445e-09,
+    "delta_vs_base": -0.0116
+   },
+   {
+    "model": "canonical_fwd",
+    "n": 284,
+    "term": "apo_fwd_can_z",
+    "beta": 0.0378,
+    "se": 0.0527,
+    "ci_lo": -0.066,
+    "ci_hi": 0.1416,
+    "p": 0.474,
+    "delta_vs_base": NaN
+   },
+   {
+    "model": "canonical_folded",
+    "n": 284,
+    "beta": 0.7799,
+    "se": 0.1265,
+    "ci_lo": 0.5308,
+    "ci_hi": 1.029,
+    "p": 2.56e-09,
+    "delta_vs_base": -0.0036
+   },
+   {
+    "model": "canonical_folded",
+    "n": 284,
+    "term": "apo_folded_can_z",
+    "beta": 0.0071,
+    "se": 0.0492,
+    "ci_lo": -0.0898,
+    "ci_hi": 0.104,
+    "p": 0.8855,
+    "delta_vs_base": NaN
+   },
+   {
+    "model": "frac_form",
+    "n": 273,
+    "beta": 0.7637,
+    "se": 0.1251,
+    "ci_lo": 0.5174,
+    "ci_hi": 1.0099,
+    "p": 3.704e-09,
+    "delta_vs_base": -0.0198
+   },
+   {
+    "model": "frac_form",
+    "n": 273,
+    "term": "apo_frac_form_z",
+    "beta": 0.0013,
+    "se": 0.0502,
+    "ci_lo": -0.0975,
+    "ci_hi": 0.1002,
+    "p": 0.9786,
+    "delta_vs_base": NaN
+   },
+   {
+    "model": "tmb",
+    "n": 284,
+    "beta": 0.7843,
+    "se": 0.1242,
+    "ci_lo": 0.5397,
+    "ci_hi": 1.0289,
+    "p": 1.109e-09,
+    "delta_vs_base": 0.0008
+   },
+   {
+    "model": "tmb",
+    "n": 284,
+    "term": "tmb_z",
+    "beta": -0.0089,
+    "se": 0.0576,
+    "ci_lo": -0.1222,
+    "ci_hi": 0.1044,
+    "p": 0.8772,
+    "delta_vs_base": NaN
+   },
+   {
+    "model": "a119+tmb",
+    "n": 284,
+    "beta": 0.8128,
+    "se": 0.1266,
+    "ci_lo": 0.5635,
+    "ci_hi": 1.062,
+    "p": 6.106e-10,
+    "delta_vs_base": 0.0293
+   },
+   {
+    "model": "a119+tmb",
+    "n": 284,
+    "term": "apobec_diff_a119_z",
+    "beta": -0.0952,
+    "se": 0.083,
+    "ci_lo": -0.2585,
+    "ci_hi": 0.0681,
+    "p": 0.2521,
+    "delta_vs_base": NaN
+   },
+   {
+    "model": "a119+tmb",
+    "n": 284,
+    "term": "tmb_z",
+    "beta": -0.0764,
+    "se": 0.0822,
+    "ci_lo": -0.2383,
+    "ci_hi": 0.0855,
+    "p": 0.3539,
+    "delta_vs_base": NaN
+   },
+   {
+    "model": "canonical_fwd+tmb",
+    "n": 284,
+    "beta": 0.7704,
+    "se": 0.1252,
+    "ci_lo": 0.5238,
+    "ci_hi": 1.017,
+    "p": 2.752e-09,
+    "delta_vs_base": -0.0131
+   },
+   {
+    "model": "canonical_fwd+tmb",
+    "n": 284,
+    "term": "apo_fwd_can_z",
+    "beta": 0.0536,
+    "se": 0.0599,
+    "ci_lo": -0.0643,
+    "ci_hi": 0.1714,
+    "p": 0.3716,
+    "delta_vs_base": NaN
+   },
+   {
+    "model": "canonical_fwd+tmb",
+    "n": 284,
+    "term": "tmb_z",
+    "beta": -0.0365,
+    "se": 0.0653,
+    "ci_lo": -0.165,
+    "ci_hi": 0.0921,
+    "p": 0.5769,
+    "delta_vs_base": NaN
+   },
+   {
+    "model": "canonical_folded+tmb",
+    "n": 284,
+    "beta": 0.7793,
+    "se": 0.1268,
+    "ci_lo": 0.5297,
+    "ci_hi": 1.0289,
+    "p": 2.829e-09,
+    "delta_vs_base": -0.0042
+   },
+   {
+    "model": "canonical_folded+tmb",
+    "n": 284,
+    "term": "apo_folded_can_z",
+    "beta": 0.0108,
+    "se": 0.0522,
+    "ci_lo": -0.092,
+    "ci_hi": 0.1135,
+    "p": 0.8368,
+    "delta_vs_base": NaN
+   },
+   {
+    "model": "canonical_folded+tmb",
+    "n": 284,
+    "term": "tmb_z",
+    "beta": -0.013,
+    "se": 0.0611,
+    "ci_lo": -0.1333,
+    "ci_hi": 0.1072,
+    "p": 0.831,
+    "delta_vs_base": NaN
+   }
+  ]
+ },
+ "tmb_stratified": [
+  {
+   "tmb_tertile": "low",
+   "model": "BASE",
+   "n": 99,
+   "n_hs": 9,
+   "beta": 1.2871,
+   "p": 0.000122
+  },
+  {
+   "tmb_tertile": "low",
+   "model": "BOTH",
+   "n": 99,
+   "n_hs": 9,
+   "beta": 1.1972,
+   "p": 0.0003073
+  },
+  {
+   "tmb_tertile": "mid",
+   "model": "BASE",
+   "n": 90,
+   "n_hs": 17,
+   "beta": 0.7377,
+   "p": 0.003173
+  },
+  {
+   "tmb_tertile": "mid",
+   "model": "BOTH",
+   "n": 90,
+   "n_hs": 17,
+   "beta": 0.7427,
+   "p": 0.00355
+  },
+  {
+   "tmb_tertile": "high",
+   "model": "BASE",
+   "n": 95,
+   "n_hs": 30,
+   "beta": 0.6364,
+   "p": 0.0001823
+  },
+  {
+   "tmb_tertile": "high",
+   "model": "BOTH",
+   "n": 95,
+   "n_hs": 30,
+   "beta": 0.6449,
+   "p": 0.0002028
+  }
+ ],
+ "reading": "The discovery association is robust to the APOBEC index definition: the a119 pooled-imbalance statistic, the canonical Roberts forward-strand C>T−C>G difference, the strand-folded variant and the fraction-difference form all leave the HS coefficient essentially unchanged (all added APOBEC terms n.s.), within and across TMB tertiles. Count-difference APOBEC indexes correlate with TMB; the HS association is directionally stable in every TMB stratum."
+}

@@ -1,0 +1,3 @@
+cohort	genes	n	hotspots	rho	draws	exceedances	p_two_sided	p_one_sided	null_mean	strata	covariates	seed
+CN-CC	11710	64	10	0.11233617475050688	5000	1539	0.3079384123175365	0.15676864627074585	0.0010496577757635088	HPV by histology	1 + age + C(stage) + C(histology) + C(hpv)	20261230
+Ojesina	11710	74	8	0.12388062536696538	5000	1547	0.3095380923815237	0.15856828634273146	-0.00015974476567348503	histology	1 + age + C(histology)	20261231

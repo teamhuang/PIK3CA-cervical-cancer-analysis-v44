@@ -1,0 +1,10 @@
+{
+  "observed": 0.36348052798024694,
+  "draws": 5000,
+  "exceedances": 1,
+  "p_two_sided": 0.0003999200159968006,
+  "null_mean": 0.015913358173394777,
+  "null_sd": 0.1074479075972588,
+  "seed": 20261224,
+  "method": "Fixed TCGA t statistics; PUMC labels permuted within HPV-by-histology strata; clinical covariates age, stage, histology, HPV; two-sided absolute Spearman rho; add-one."
+}

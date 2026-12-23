@@ -39,7 +39,7 @@
   "pfi_v39.py": "788f8c069d58615b89291aef51b942ed306e0460b0938238993e0f15ce1044a1",
   "postprocess_v39.py": "029ee31b060d94e7dd3539b0ced4596ff3cdd49a96c9ba888157e6c20ffca787",
   "rank_overlap_v37.py": "b96ca28f5aa3b1148dfe6ce3f3a889a4145ddab3eb605cc1fb4be39de10c6059",
-  "README.md": "f362d256736f2e9bc8b0e0e3ad5b484fd8783f9c9b01205359c26a1e6134bc73",
+  "README.md": "df4a5f8b72601e17148c01568f854b9b2299ef7061e09f69f1ad8c3083c2ee3e",
   "requirements.txt": "4ef63e235e0d905308bda51d4904da1489471b5f3231551d45f6c5c01cebae90",
   "revision_v25/code/common.py": "8bbd49401d620f202f475e9c1ecbbe867e1dc089716de9dcd474fafedb644ae4",
   "revision_v25/code/rr_a145_unified_crosscohort.py": "ab956dd0375cd9c178d44c7d67ba65e6c2f658f3465eabdb7d1872a37c70d34c",
@@ -50,5 +50,13 @@
   "support_v38.py": "7cfa9d0fd880833a9d9a49eea2959e75d7c860c1fc52d4833e00a2af549d72e1",
   "third_cohort_v38.py": "dec7ecbd4d73875f08c23ed8e3d4655fc44fd67bbef8a27c5a65e1be7aa645ba",
   "verify_headlines_v40.py": "877d72e491d7b341a1ba20331a7b539bd716172757c5873ae76e9454a674a209",
-  "verify_independent_v41.py": "2cb58799dfe2627aab2b8fc20bdc248557b62dafaec2e42c682c7e0a6d7e9e03"
+  "verify_independent_v41.py": "2cb58799dfe2627aab2b8fc20bdc248557b62dafaec2e42c682c7e0a6d7e9e03",
+  "rank_permutation_v47.py": "48914111f3d2ceb635826d332c0ce4356ba7edbd87d54d4fe78cb819e5d6fd1e",
+  "analyses_v48.py": "8af4bee5220df7a26915325b29aa150a78fd3a4f06b141aa29ff0f2e13fe88b0",
+  "analysis/a121_apobec_index_verification.py": "d8e2fd23b6e169d2087ee97496800f96494ca125c0b4df319f3da7bd30b92d47",
+  "analysis/a121_summary.json": "ba92d792098e24aa45c2afdc7aa670a757d52ff94803e59d9c89e608e5032e8a",
+  "audit_v47/rank_permutation.json": "f02ebdb48526b9dabbc01c0464a8b2c46c3ada16ea663240f7b13ce9a6350a31",
+  "audit_v48/external_rho.tsv": "7f3791ee1cc7f4c7aee93ad4417e89023874151860c2f5c6b77838518e9c1cf9",
+  "audit_v48/tcga_3q_arm.tsv": "876f77c0d6db69f9c52de88201e0b2ffb0a2a4da475fae35cc3c4096882b694f",
+  "docs/v48_addendum.md": "cec51a45255ddb2b6c0ef9bf8b480e35b70ff7318134c74361b47fe40d173693"
 }
